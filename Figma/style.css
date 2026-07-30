@@ -1,0 +1,207 @@
+html, body {
+  margin: 0;
+  padding: 0;
+    box-sizing: border-box;}
+:root {--primary-color: #003459;}
+
+
+.container { 
+    padding: 30px 130px;
+    background: linear-gradient(to right, #FCEED5, #FCEED5, #FFE7BA);
+     height: 695px;
+     width:cover;
+}
+header {display:flex;
+justify-content: space-between;
+align-items: center;
+z-index:5;}
+
+.nav {   display:flex;
+gap:48px;}
+.nav .nav_item {font-family: be vietnam pro, sans-serif;
+font-size: 16px;
+font-weight: 700;
+font-style: bold;
+color: var(--primary-color);
+background-color: transparent;
+}
+.learn_more {display:flex; 
+    gap:14px;
+    width: 511px;
+}
+.join {
+font-family: be vietnam pro, sans-serif;
+background-color: var(--primary-color);
+color: #FDFDFD;
+border: none;
+border-radius:57px ;
+padding:10px 28px;
+width: 217px;
+height:44px;    
+cursor: pointer;
+margin-left: 14px;
+}
+.search_area {
+ height:20px;
+width: 280px;
+padding:16px;
+display: flex;
+border:none;
+border-radius: 46px;
+background-color: #F3F3F3;
+font-family: be vietnam pro, sans-serif;
+color:#99A2A5;
+}
+a {text-decoration: none;}
+.search {
+border:none;
+outline:none;
+background-color: #F3F3F3;
+margin-left:12px;
+}
+.title {
+  font-family: be vietnam, sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size:60px;
+  color: var(--primary-color);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.subtitle {
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-top: 4px;
+    white-space: nowrap;
+}
+.description {font-family: be vietnam, sans-serif;font-weight: 500px; font-size:16px;text-align: justify;}
+.about {width:164px;height:48px;border-radius:57px;font-family: be vietnam, sans-serif; font-weight:500px;font-size:16px;background-color: transparent;justify-content: space-between; margin-right:18px;padding:12px 28px;}
+.explore_now {width: 169px; height:48px; border-radius: 57px; font-family: be vietnam, sans-serif; font-size: 16px; font-weight:500px;background-color: var(--primary-color); color:white; border:none;padding: 16px 28px; white-space: nowrap;}
+.banner {
+  position: relative; /* Làm gốc tọa độ cho hình ảnh */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width:100%;
+}
+
+.banner_text {                  
+ position: sticky;
+  max-width: 480px;
+  max-height:242px;
+  z-index: 5; /* Đảm bảo chữ luôn nổi lên trên background */
+}
+
+.banner_buttons {
+  display: flex;
+  position:sticky;
+  gap: 14px;
+  margin-top: 34px;
+    z-index:5;
+}
+
+/* Định vị hình ảnh đè lên bên phải */
+.banner_image {
+  position: sticky;
+  right: 0;
+  bottom: 0;
+  z-index: 3; /* Nổi lên trên cùng */
+  pointer-events: none; /* Tránh cản trở click */
+  line-height:0;
+  overflow:hidden;
+  margin-top:64px;
+}
+
+.banner_image img {height: 611px;display: block;}
+
+.section1 {
+   padding: 60px 130px; 
+  box-sizing: border-box;
+  position:relative;
+  background-color: hsl(0, 100%, 99%);
+  width: cover;
+  height: auto;
+}
+.section1_header {max-height: 62px;
+}
+.new {font-family: be vietnam, sans-serif; font-size:16px;font-weight: 500;}
+.pets {font-family:be vietnam, sans-serif;font-weight: 700;font-size:24px;color:var(--primary-color);font-style:bold;}
+.section1 button {position: sticky;
+top:78px;
+left:1178px;
+font-family: be vietnam,sans-serif;
+color: var(--primary-color);
+font-weight: 500;
+font-style:medium;
+font-size:14px;
+background-color: transparent;
+padding: 12px 28px;
+border-color:var(--primary-color);
+border-radius:57px;
+outline:none;}
+
+.box_text {background-color: #FDFDFD;
+border:none;
+border-radius:57px;
+height:378px;
+width: 280px;}
+
+.section1_header {display: flex;
+align-items: center;
+justify-content: space-between;}
+
+/* Danh sách thú cưng chia 4 cột */
+.pet_list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cột bằng nhau */
+  gap: 20px;                             /* Khoảng cách giữa các ô */
+  margin-top: 28px;
+}
+
+/* Thẻ Card Thú Cưng */
+.pet_card {
+  background: #FDFDFD;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0px 4px 28px rgba(0, 0, 0, 0.08);
+}
+
+.pet_card:hover {
+  cursor: pointer;
+}
+
+.pet_img img {
+  width: 100%;
+  height: 264px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.pet_info {
+  padding: 8px 8px 12px 8px;
+}
+
+.pet_name {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin: 8px 0 4px 0;
+}
+
+.pet_detail {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 12px;
+  color: #667479;
+  margin: 0 0 4px 0;
+}
+
+.pet_price {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--primary-color);
+}

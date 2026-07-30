@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --primary-color: #003459;
+}
+
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.container {
+    margin: 0px 130px;
+}
+
+/* Header */
+.header {
+    background: #FCEED5;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0;
+}
+.header .tablet__icon {
+    display: none;
+}
+.header .nav-list {
+    display: flex;
+    gap: 48px;
+}
+.header .nav-item a {
+    font-weight: 700;
+    font-size: 16px;
+    text-decoration: none;
+    color: var(--primary-color);
+}
+.header-button {
+    display: flex;
+    gap: 14px;
+}
+
+.header-button button {
+    border-radius: 57px;
+    background-color: var(--primary-color);
+    padding: 10px 28px;
+    color: #FDFDFD;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+.header-button input {
+    border-radius: 46px;
+    background-color: #F3F3F3;
+    padding: 12px 48px;
+    border: none;
+    color: #99A2A5;
+    font-size: 14px;
+    font-weight: 500;
+    outline: 0;
+}
+.header-input {
+    position: relative;
+}
+.header-input img {
+    position: absolute;
+    top: 10px;
+    left: 16px;
+}
+
+@media (max-width: 1280px) {
+    .header-button .header-input {
+        display: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .header-button, .nav-list {
+        display: none!important;
+    }
+    .header .tablet__icon {
+        display: flex;
+    }
+    .header .container {
+        padding: 20px 0;
+        margin: 0px 20px;
+    }
+}
+@media (max-width: 640px) {
+    .header .container {
+        padding: 10px 0;
+        margin: 0px 10px;
+    }
+}
+
+/* End Header */
+
+
+/* section 3 */
+.section-3 {
+    margin-top: 60px;
+}
+.section-3 .content {
+    background-image: url("assets/images/banner.svg");
+    background-repeat: no-repeat;
+    border-radius: 20px;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    justify-content: space-between;
+}
+.section-3 .content .left img {
+    height: 342px;
+    position: relative;
+    bottom: -10px;
+}
+.section-3 .content .right {
+    width: 40%;
+    margin-right: 85px;
+    color: var(--primary-color);
+    text-align: right;
+}
+.section-3 .content .right .title {
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 52px;
+}
+.section-3 .content .right .plus {
+    font-weight: 700;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+.section-3 .content .right .subs {
+    font-weight: 500;
+    margin-bottom: 24px;
+    font-size: 12px;
+}
+/* end section 3 */
